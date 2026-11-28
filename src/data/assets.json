@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1",
+    "assetCode": "AST-2026-001",
+    "name": "Gordon Plaza Building",
+    "type": "Building",
+    "location": "Mumbai",
+    "condition": "Good",
+    "purchaseDate": "2019-03-15",
+    "purchaseCost": 4500000,
+    "status": "Active"
+  }
+]
