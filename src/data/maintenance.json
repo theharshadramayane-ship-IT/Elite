@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "assetId": "1",
+    "type": "Routine",
+    "priority": "Low",
+    "scheduledDate": "2026-04-10",
+    "status": "Scheduled",
+    "estimatedCost": 15000
+  }
+]
