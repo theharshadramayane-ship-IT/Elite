@@ -96,3 +96,16 @@ GitHub: @theharshadramayane-ship-IT
 
 License
 MIT License — see LICENSE for details.
+
+
+## Roadmap
+- [x] Project setup
+- [x] UI component library
+- [x] Asset registry page
+- [ ] Dashboard
+- [ ] Asset detail view
+- [x] Maintenance scheduler
+- [ ] Search & filter
+- [ ] Rust/Go backend
+- [ ] PostgreSQL integration
+- [ ] Vercel deployment
